@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 297 36" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ec407a"/><stop offset=".5" stop-color="#d81b60"/><stop offset="1" stop-color="#ab47bc"/>
+    </linearGradient>
+    <g id="flor">
+      <circle cx="0" cy="-4.5" r="3.8"/><circle cx="4.3" cy="-1.4" r="3.8"/><circle cx="2.6" cy="3.6" r="3.8"/>
+      <circle cx="-2.6" cy="3.6" r="3.8"/><circle cx="-4.3" cy="-1.4" r="3.8"/>
+    </g>
+  </defs>
+  <rect width="297" height="36" fill="url(#b)"/>
+  <g transform="translate(16 18)" fill="#fce4ec"><use href="#flor"/><circle r="2.6" fill="#ffd54f"/></g>
+  <g transform="translate(34 26) scale(.7)" fill="#f8bbd0"><use href="#flor"/><circle r="2.6" fill="#fff59d"/></g>
+  <g transform="translate(281 18)" fill="#fce4ec"><use href="#flor"/><circle r="2.6" fill="#ffd54f"/></g>
+  <g transform="translate(263 27) scale(.7)" fill="#e1bee7"><use href="#flor"/><circle r="2.6" fill="#fff59d"/></g>
+  <g fill="#fff" opacity=".55"><circle cx="70" cy="8" r="1.2"/><circle cx="120" cy="29" r="1"/><circle cx="180" cy="7" r="1.2"/><circle cx="230" cy="28" r="1"/></g>
+</svg>

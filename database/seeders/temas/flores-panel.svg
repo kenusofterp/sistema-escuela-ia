@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 210" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fce4ec"/><stop offset=".55" stop-color="#f8bbd0"/><stop offset="1" stop-color="#e1bee7"/>
+    </linearGradient>
+    <g id="flor">
+      <circle cx="0" cy="-7" r="6"/><circle cx="6.7" cy="-2.2" r="6"/><circle cx="4.1" cy="5.7" r="6"/>
+      <circle cx="-4.1" cy="5.7" r="6"/><circle cx="-6.7" cy="-2.2" r="6"/>
+    </g>
+    <g id="mariposa">
+      <path d="M0 0c-8-10-18-8-16 0 2 6 10 6 16 0z"/><path d="M0 0c8-10 18-8 16 0-2 6-10 6-16 0z"/>
+      <path d="M0 0c-6 6-12 10-10 14 3 3 8-2 10-14z"/><path d="M0 0c6 6 12 10 10 14-3 3-8-2-10-14z"/>
+    </g>
+  </defs>
+  <rect width="128" height="210" fill="url(#f)"/>
+  <g fill="#fff" opacity=".7">
+    <circle cx="16" cy="20" r="1.4"/><circle cx="104" cy="14" r="1"/><circle cx="60" cy="40" r="1.2"/><circle cx="116" cy="70" r="1.5"/><circle cx="10" cy="96" r="1"/>
+  </g>
+  <g fill="none" stroke="#66bb6a" stroke-width="2.2" stroke-linecap="round">
+    <path d="M22 210c0-30 6-52 10-74"/><path d="M60 210c2-36-2-66-6-92"/><path d="M100 210c-2-26 2-46 8-64"/>
+  </g>
+  <g fill="#81c784">
+    <path d="M28 170c-12-4-16-12-14-18 8 2 14 8 14 18z"/><path d="M57 160c12-6 18-4 20 2-8 4-14 4-20-2z"/>
+    <path d="M102 180c-10-2-14-8-14-14 8 2 12 6 14 14z"/>
+  </g>
+  <g transform="translate(32 132)" fill="#ec407a"><use href="#flor"/><circle r="4.4" fill="#ffd54f"/></g>
+  <g transform="translate(54 116) scale(1.25)" fill="#ab47bc"><use href="#flor"/><circle r="4.4" fill="#fff176"/></g>
+  <g transform="translate(108 144) scale(.95)" fill="#ff7043"><use href="#flor"/><circle r="4.4" fill="#ffee58"/></g>
+  <g transform="translate(20 196) scale(.8)" fill="#f48fb1"><use href="#flor"/><circle r="4.4" fill="#fff59d"/></g>
+  <g transform="translate(84 198) scale(.85)" fill="#ce93d8"><use href="#flor"/><circle r="4.4" fill="#fff59d"/></g>
+  <g transform="translate(44 64) rotate(-15)" fill="#ba68c8" stroke="#6a1b9a" stroke-width=".8"><use href="#mariposa"/></g>
+  <g transform="translate(96 40) rotate(12) scale(.7)" fill="#f06292" stroke="#ad1457" stroke-width=".8"><use href="#mariposa"/></g>
+  <path d="M84 92c-3-5-11-3-9 3 1 3 9 9 9 9s8-6 9-9c2-6-6-8-9-3z" fill="#e91e63" opacity=".8"/>
+  <path d="M18 48c-2-3.5-7.5-2-6.5 2 .7 2 6.5 6.5 6.5 6.5s5.8-4.5 6.5-6.5c1-4-4.5-5.5-6.5-2z" fill="#f06292" opacity=".8"/>
+</svg>

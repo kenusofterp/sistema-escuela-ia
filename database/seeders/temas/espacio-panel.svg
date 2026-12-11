@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 210" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b4c"/><stop offset="0.6" stop-color="#27286e"/><stop offset="1" stop-color="#4a2a7a"/>
+    </linearGradient>
+    <radialGradient id="planeta" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffb74d"/><stop offset="1" stop-color="#e65100"/>
+    </radialGradient>
+    <radialGradient id="luna" cx="0.4" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#fffde7"/><stop offset="1" stop-color="#cfd8dc"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="210" fill="url(#cielo)"/>
+  <g fill="#fff">
+    <circle cx="10" cy="12" r="0.9"/><circle cx="30" cy="28" r="0.6"/><circle cx="58" cy="9" r="1.1"/><circle cx="95" cy="20" r="0.7"/>
+    <circle cx="117" cy="44" r="1"/><circle cx="18" cy="70" r="0.7"/><circle cx="70" cy="58" r="0.5"/><circle cx="108" cy="88" r="0.8"/>
+    <circle cx="12" cy="118" r="1"/><circle cx="48" cy="104" r="0.6"/><circle cx="88" cy="128" r="0.9"/><circle cx="120" cy="150" r="0.6"/>
+    <circle cx="25" cy="160" r="0.8"/><circle cx="64" cy="176" r="0.6"/><circle cx="104" cy="196" r="1"/><circle cx="8" cy="200" r="0.6"/>
+  </g>
+  <g fill="#ffe082">
+    <path d="M40 40l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z"/>
+    <path d="M100 110l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2z"/>
+    <path d="M20 140l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/>
+  </g>
+  <circle cx="98" cy="40" r="14" fill="url(#luna)"/>
+  <circle cx="93" cy="36" r="2.5" fill="#b0bec5" opacity=".6"/><circle cx="103" cy="45" r="3.2" fill="#b0bec5" opacity=".5"/>
+  <g transform="translate(34 176)">
+    <ellipse cx="0" cy="0" rx="34" ry="9" fill="none" stroke="#ffcc80" stroke-width="3" transform="rotate(-15)"/>
+    <circle r="20" fill="url(#planeta)"/>
+    <path d="M-17 -6q17 6 34 0" stroke="#bf360c" stroke-width="2.5" fill="none" opacity=".5"/>
+    <path d="M-19 4q19 6 38 0" stroke="#bf360c" stroke-width="2" fill="none" opacity=".4"/>
+    <path d="M-33 9a34 9 0 0 0 64 -9" fill="none" stroke="#ffcc80" stroke-width="3" transform="rotate(-15)"/>
+  </g>
+  <g transform="translate(66 108) rotate(30)">
+    <path d="M0 -38c10 10 14 26 12 44h-24c-2-18 2-34 12-44z" fill="#eceff1" stroke="#90a4ae" stroke-width="1.2"/>
+    <path d="M0 -38c4 4 7 9 9 15h-18c2-6 5-11 9-15z" fill="#e53935"/>
+    <circle cy="-8" r="6" fill="#4fc3f7" stroke="#90a4ae" stroke-width="1.6"/>
+    <path d="M-12 0l-10 16 10-4z" fill="#e53935"/><path d="M12 0l10 16-10-4z" fill="#e53935"/>
+    <path d="M-8 8h16l-2 6h-12z" fill="#90a4ae"/>
+    <path d="M-6 14q6 22 12 0q-6 9-12 0z" fill="#ffb300"/><path d="M-3 14q3 12 6 0q-3 5-6 0z" fill="#fff59d"/>
+  </g>
+</svg>
